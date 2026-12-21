@@ -1,52 +1,34 @@
-const STATS = [
-  { n: "7", l: "Stone families" },
-  { n: "500+", l: "Homes beautified" },
-  { n: "3", l: "Cities served" },
-];
+import Image from "next/image";
 
 export default function About() {
   return (
-    <section className="about" id="about">
+    <section className="about" id="about" aria-labelledby="about-title">
       <div className="container about-grid">
         <div className="about-img">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Image
             src="/images/about-craftsmanship.jpg"
-            alt="Stone carver hand-finishing a marble edge in the CJ Marble & Granite workshop"
+            alt="Carefully finished natural stone surface"
+            fill
+            sizes="(max-width: 760px) 100vw, 46vw"
           />
         </div>
 
         <div className="about-text">
-          <span className="eyebrow">Our studio</span>
-          <h2>
-            We beautify
-            <br />
-            your <em>home.</em>
+          <span className="eyebrow">A little about us</span>
+          <h2 id="about-title">
+            Natural stone, chosen for <em>lasting beauty.</em>
           </h2>
-
           <p>
-            CJ Marble &amp; Granite is a Nigerian, family-run stone house. We
-            work the way stone should be worked — slowly, by hand, with
-            respect for the vein. Every slab is inspected before it leaves the
-            yard; every joint is checked before we leave your home.
+            CJ Marble brings together marble, granite and finishing materials
+            for homes and spaces with a lasting sense of character.
           </p>
-
           <p>
-            We supply homeowners, builders, interior designers and developers
-            across Lagos, Abuja and Port Harcourt — and we ship crates and
-            slabs to trade buyers nationwide. No project is too small for a
-            careful fit, and no slab leaves us unless we would put it in our
-            own home.
+            From statement slabs to refined tiles, we make it easier to find
+            materials that suit your project, your style and the way you live.
           </p>
-
-          <div className="about-stats">
-            {STATS.map((s) => (
-              <div className="about-stat" key={s.l}>
-                <div className="n">{s.n}</div>
-                <div className="l">{s.l}</div>
-              </div>
-            ))}
-          </div>
+          <a className="link-arrow" href="#services">
+            Explore our materials <span className="arr" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>

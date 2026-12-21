@@ -6,6 +6,7 @@ A single-page marketing site for **CJ Marble & Granite**, a Nigerian stone
 house dealing in marble slabs, granite, marble tiles, white stones, POP
 materials, stamping materials and marble crates.
 
+Logo
 The design is an editorial, "quiet luxury" style adapted from a furniture
 reference — warm cream background, terracotta accent, charcoal text, Playfair
 Display serif headlines paired with Inter body text.
