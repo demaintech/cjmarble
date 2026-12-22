@@ -1,4 +1,4 @@
-const whatsappNumber = "2348000000000";
+const whatsappNumber = "08133164372";
 
 export default function Contact() {
   return (
